@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: jcarric123456799.github.io/cartografia/
+  baseUrl: jcarric123456799.github.io/cartografia
   ignorePatterns:
     - private
     - templates
