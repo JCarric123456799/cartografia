@@ -155,6 +155,11 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options: 
+        localGraph:
+            scale: 1.5 
+        globalGraph:
+            scale: 1.5
     layout:
       position: left
       priority: 50
