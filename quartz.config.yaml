@@ -160,7 +160,7 @@ plugins:
             scale: 1.5 
         globalGraph:
             repelForce: 0.20
-            centerForce: 1
+            centerForce: 100
             linkDistance: 10
             enableRadial: false
             focusOnHover: true
