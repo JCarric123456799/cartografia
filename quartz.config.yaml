@@ -159,9 +159,9 @@ plugins:
         localGraph:
             scale: 1.5 
         globalGraph:
-            repelForce: 13.6
-            centerForce: 0.54
-            linkDistance: 30
+            repelForce: 0.20
+            centerForce: 1
+            linkDistance: 10
             enableRadial: false
             focusOnHover: true
             scale: 1.5
