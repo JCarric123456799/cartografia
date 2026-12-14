@@ -155,21 +155,21 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
-    options: 
-        localGraph:
-            scale: 1.5 
-        globalGraph:
-            repelForce: 0.00001
-            centerForce: 100
-            linkDistance: 10
-            enableRadial: true
-            focusOnHover: true
-            scale: 0.5
     layout:
       position: left
       priority: 50
   - source: "@quartz-community/graph"
     enabled: true
+    options:
+      localGraph:
+        scale: 1.5
+      globalGraph:
+        repelForce: 0.3
+        centerForce: 0.4
+        linkDistance: 20
+        enableRadial: false
+        focusOnHover: true
+        scale: 1.0
     layout:
       position: right
       priority: 10
@@ -235,9 +235,7 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
-      links:
-        
-        
+      links: {}
     layout:
       position: footer
       priority: 50
