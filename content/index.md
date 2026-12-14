@@ -1,4 +1,0 @@
----
-title: Cartografía - Javier Carricondo
----
-
