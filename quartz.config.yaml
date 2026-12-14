@@ -159,6 +159,11 @@ plugins:
         localGraph:
             scale: 1.5 
         globalGraph:
+            repelForce: 13.6
+            centerForce: 0.54
+            linkDistance: 30
+            enableRadial: false
+            focusOnHover: true
             scale: 1.5
     layout:
       position: left
