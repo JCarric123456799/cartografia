@@ -5,3 +5,6 @@ Como producto persigo figuras elocuentes, que dialogan conmigo, comunicando sus 
 
 ![[Pasted image 20261215011309.png|353]]
 
+Esta figura, deshumanizada por las aberraciones del proceso, termina existiendo en un valle entre lo directamente reconocible, y lo infrahumano, del que surge una extraña presencialidad propia de un objeto trascendental, relacionado con lo inquietante de nuestro interior. El valle entonces representa una zona en la que las formas tienen la extraña capacidad de crear convergencias que crean comunión entre los espectadores. 
+
+LA PIEZA ACTÚA COMO UN TEMPLO, UN CATALIZADOR PARA LA INTROSPECCIÓN. 

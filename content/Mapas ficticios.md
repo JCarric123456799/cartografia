@@ -1,0 +1,2 @@
+[[Uso de tecnologías para desarrollo artístico]]
+Mapas de juegos, de mundos de ciencia ficción o de fantasía, el concepto de Mappa Mundi es ampliamente usado como recurso para hacer que un mundo inventado se pueda comprender rápidamente de un vistazo, donde el espectador puede comenzar a sumergirse. 

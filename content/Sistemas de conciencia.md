@@ -1,1 +1,7 @@
 [[Objetivos]]
+
+Uno de los objetivos principales del TFM que voy a empezar a abordar, será afrontar el hecho de que a la hora de producir, visualizo constantemente cómo los cuerpos con los que trabajo, tienen necesidades que yo puedo satisfacerles completando estos cuerpos. 
+
+_Los rudimentarios cuerpos fueron creciendo, con tornillos, módulos de madera, escayola y escrituras, como extensiones artificiales sobre sus carnes. Se añade o quita material de forma arbitraria atendiendo a las necesidades siempre de la presencia generada, y capa tras capa, depositadas de manera sedimentaria, hacen que el cuerpo sea cada vez más y más profundo, donde cada capa dialoga con la anterior._
+
+Este escrito, sacado de un fragmento de mis notas personales, muestra de manera bastante gráfica la forma en la que veo mi producción. Confrontando este "deseo", me doy cuenta de que no quiero crear una persona, sino analizar lo que significa ser una persona. Aislando distintas partes de nosotros mismos, (una práctica que creo que es bastante universal en el arte: aislar una parte de algo para analizarla) se separan los sistemas de los que estamos hechos, sistemas que conforman la conciencia completa de una persona. Me doy cuenta de que la sensación que persigo está ligada directamente con la sensación que quiero que sea capaz de percibir los cuerpos que produzco. Quiero profundizar en esto. 

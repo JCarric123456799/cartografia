@@ -1,1 +1,4 @@
 [[Metodología]]
+El acto de producir una acción desde la experiencia previa. Me gusta repetir, involuntariamente, metódicamente. Cuando repito, pequeñas aberraciones salen entre los resultados. Cuando parto de la repetición, los hijos siempre conservan el alma de sus padres. La repetición experimental tiene una cualidad sedimentaria, la información se apila, una encima de otra, hasta formar montañas, montañas de afinidad hacia la forma repetida. Lo descubierto se deposita sobre lo ya establecido. 
+
+La repetición se convierte en el ambiente en el que se producen cambios involuntarios entre repetición y repetición. Estos cambios involuntarios las producen "coautores" invisibles, como el Caos. 

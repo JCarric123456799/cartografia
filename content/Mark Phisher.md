@@ -1,1 +1,2 @@
-[[Referentes]]
+[[Sociología]]
+_Lo raro y lo espeluznante_ (2017). A través de una recopilación de varias obras de arte, Mark Fisher explora lo "raro" y lo "espeluznante", estableciendo que estos son herramientas que podemos llegar a usar para explorarnos desde "paisajes desprovistos de lo humano", casi funcionando como una proyección astral. Entre las obras de la recopilación, hay una selección de relatos de ciencia ficción de autores como H. P. Lovecraft, Philip K. Dick, Cristopher Nola, Stanley Kubrick... Y otros tipos de media, como la música ambiental de Brian Eno. 

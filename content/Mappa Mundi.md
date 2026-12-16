@@ -1,0 +1,4 @@
+[[Objeto de estudio]]
+El término "Mappa mundi" se refiere a una representación cartográfica de toda la superficie terrestre. Es la "visión del ojo de Dios", y representaciones como esta tienen un gran poder sobre nuestra percepción del mundo. 
+
+Pongamos como ejemplo actual la proyección de Mercator, que es la que usamos actualmente para proyectar los mapas que vemos todos los días. En el traslado del 3D de la Tierra al 2D de los mapas, ciertas deformaciones tienen que ser hechas, y en concreto, la proyección de Mercator fue utilizada mucho por ser una deformación apta para navegaciones (dado que una línea recta en el mapa 2D significaba también una línea recta alrededor del globo terráqueo). Su uso continuado para contextos no relacionados con la navegación tiene polémica, dado que en esta proyección Europa, el norte de Asia y América del norte reciben mayor representación, en comparación con los demás continentes, al estar representados más grandes. 
