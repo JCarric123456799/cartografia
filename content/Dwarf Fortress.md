@@ -1,1 +1,4 @@
 [[Videojuegos]]
+Un juego de simulación de creación y optimización de mazmorras que originalmente empezó con un lenguaje también basado únicamente en ASCII. Cada letra representaba una entidad, podía ser un personaje, un muro, un enemigo… Este juego se caracterizaba por llevar la simulación hasta niveles complejísimos (por poner un ejemplo, tus personajes pueden llegar a enfadarse por la falta de cerveza, y empezar a matarse entre ellos). El caso, y la relación del mural producido con este juego, es el nivel de simbolismo que puede llegar a tener algo tan simple como un caracter. Eso, y la clara vista cenital que comparten ambas experiencias.
+
+![[Pasted image 20261216141127.png]]

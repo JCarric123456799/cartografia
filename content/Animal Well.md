@@ -1,1 +1,2 @@
 [[Videojuegos]]
+Videojuego desarrollado enteramente por Billy Basso, en el transcurso de 10 años. Este juego de exploración y puzles combina su lenguaje visual pixelado, y al mismo tiempo riquísimo en texturas con puzles enrevesados, y se nota que puso un cariño especial en cada esquina de su mundo imaginario. 

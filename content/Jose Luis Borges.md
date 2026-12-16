@@ -1,1 +1,0 @@
-[[Escritores de Ciencia Ficción]]
