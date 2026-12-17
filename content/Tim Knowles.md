@@ -1,1 +1,2 @@
 [[Artistas]]
+Tim Knowles en su serie de dibujos _Tree drawings_ sigue un método parecido en la producción de sus obras. Los procesos automáticos _externos_ que determina fijando ciertas circunstancias bajo las que el evento de la creación tiene lugar. Las ramas de los árboles no reaccionan ni cambian su comportamiento para llevar a cabo el dibujo, solamente cambia el mecanismo que es sujetado a ellas. Dibujo a dibujo, el mecanismo va cambiando de forma a medida que se experimenta.
