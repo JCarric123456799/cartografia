@@ -1,0 +1,2 @@
+[[Objeto de estudio]]
+Somos capaces de pensar en [   ], pero no podemos hacerlo conscientemente. Incluso leer [   ] es imposible, porque estamos rellenando este espacio vacío con una onomatopeya, tal como [mmm]. Algo invade inmediatamente este espacio vacío en el momento en el que pensamos en ello. Cuando nos damos cuenta de que estamos pensando en [   ], sólo podemos sentir las huellas que [   ] ha dejado atrás. La asquerosa influencia de nuestra consciencia nos impide ver [   ] como realmente es, sólo nos deja palpar su contorno. 

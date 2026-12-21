@@ -1,0 +1,5 @@
+[[Escultura digital 3d]]
+Pasar de un material a otro, perder parte del registro, dejar que la técnica indirecta [[Aproximación a grabado]] marque con su huella inevitable tu escultura. La nada también será marcada, y le dará forma, ya que yo no puedo. 
+El archivo también le puede dar forma. La forma que sea que reciba, será una forma que yo reconozca, porque la nada es algo que todos conocemos pero no vemos. Dibujar por dibujar, esculpir por esculpir, hacer por hacer, son formas de hacer que la nada salga a la luz, a través de una ventana. Una ventana, o tal vez, un recubrimiento, como si a un cuerpo invisible se le echara pintura para descubrirlo. 
+Entonces la nada transmuta, después de incontables dibujos, después de incontables técnicas, después de incontables materiales. Todas las transmutaciones, la alquimia en su conjunto tiene esta forma de relacionarse entre sí, que sacan a la luz la forma general que puede llegar a tener esta presencia. 
+La nada suena en mi cabeza, no dejándome pensar con su indetectable tiro. 
